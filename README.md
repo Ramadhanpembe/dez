@@ -22,10 +22,10 @@ Where the course covers one orchestrator (Kestra), I also implemented the same o
 |---|--------|-----------|-------|
 | 1 | Containerized ingestion pipeline | [`pipeline/`](./pipeline) | Docker, Python, PostgreSQL, NYC Taxi Dataset |
 | 2 | Infrastructure as code | [`terraform/`](./terraform) | Terraform, GCP |
-| 3 | Orchestration (course tool) | [`kestra/`](./kestra) | Kestra |
+| 3 | Orchestration (course tool), including two LLM chat flows with and without RAG | [`kestra/`](./kestra) | Kestra, Gemini |
 | 4 | Orchestration (extension, Docker) | [`airflow-docker/`](./airflow-docker) | Apache Airflow, Docker Compose |
 | 5 | Orchestration (extension, Astro) | [`airflow-astro/`](./airflow-astro) | Apache Airflow, Astro CLI |
-| 6 | Data warehouse | [`warehouse/`](./warehouse) | BigQuery (GCP) |
+| 6 | Data warehouse and a tip-prediction model trained in BigQuery ML, served with TensorFlow Serving | [`warehouse/`](./warehouse) | BigQuery, BigQuery ML, TensorFlow Serving |
 | 7 | Analytics engineering | [`dbt-local/`](./dbt-local) | dbt |
 | 8 | Batch processing | [`batch-processing/`](./batch-processing) | Apache Spark |
 | 9 | Stream processing | [`streaming/`](./streaming) | Kafka, Redpanda, Flink |
@@ -48,7 +48,7 @@ dez/
 └── README.md
 ```
 
-Each module is self-contained, with its own dependencies and run instructions. You can start with any of them.
+Each module is self-contained, with its own README, dependencies and run instructions. You can start with any of them.
 
 ---
 
@@ -66,7 +66,6 @@ The modules follow the stages of a typical data platform:
  Streaming: Kafka / Redpanda → Flink     (streaming)
 ```
 
-<!-- TODO: replace with a real diagram (Mermaid or an image) showing how YOUR modules connect. A true diagram beats a generic one. -->
 
 ---
 
@@ -91,3 +90,7 @@ Built while following the [Data Engineering Zoomcamp](https://github.com/DataTal
 ## Author
 
 **Ramadhan Pembe**
+
+## License
+
+MIT for my code, see [LICENSE](LICENSE). The course material and the NYC TLC data belong to their owners.
