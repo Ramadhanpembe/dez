@@ -1,0 +1,2 @@
+# Notebooks hold exploration with saved outputs; count the scripts and pipelines for the language bar
+*.ipynb linguist-vendored
